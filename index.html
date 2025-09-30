@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>My Shop — Home</title>
+  
+</head>
+<body>
+
+  <!-- Header and main site navigation -->
+  <header>
+    <h1>My Shop — Home</h1>
+
+    <nav>
+      <!-- Home and main category pages -->
+      <a href="index.html">Home</a> |
+      <a href="products/products.html">Products</a> |
+      <a href="grocery/grocery.html">Grocery</a> |
+
+      <!-- Sub-pages (each file in its folder) -->
+      <a href="products/clothes/clothes.html">Clothes</a> |
+      <a href="products/bags/bags.html">Bags</a> |
+      <a href="products/shoes/shoes.html">Shoes</a> |
+      <a href="./grocery/fruits/fruits.html">Fruits</a> |
+      <a href="grocery/vegetables/vegetables.html">Vegetables</a> |
+      <a href="grocery/drinks/drinks.html">Drinks</a> |
+
+      <!-- Absolute external link (opens in new tab) -->
+      <a href="https://www.google.com" target="_blank" rel="noopener noreferrer">Google (new tab)</a>
+    </nav>
+    <hr>
+  </header>
+
+  <!-- SECTION: internal navigation (links to sections on this same page) -->
+  <section>
+    <h2>Jump inside this page</h2>
+    <!-- These five links must match IDs defined further down on this same page -->
+    <a href="#intro">Intro</a> |
+    <a href="#featured">Featured</a> |
+    <a href="#promo">Promo</a> |
+    <a href="#contact">Contact</a> |
+    <a href="#faq">FAQ</a>
+  </section>
+
+  <hr>
+  <section>
+    <h2>Direct links to specific sections on other pages</h2>
+    <ol>
+      <li><a href="products/products.html#p1">Products — Section 1 (products.html &rarr; #p1)</a></li>
+      <li><a href="products/clothes/clothes.html#c1">Clothes — Section 1 (clothes.html &rarr; #c1)</a></li>
+      <li><a href="products/bags/bags.html#b1">Bags — Section 1 (bags.html &rarr; #b1)</a></li>
+      <li><a href="grocery/fruits/fruits.html#f1">Fruits — Section 1 (fruits.html &rarr; #f1)</a></li>
+      <li><a href="grocery/vegetables/vegetables.html#v1">Vegetables — Section 1 (vegetables.html &rarr; #v1)</a></li>
+    </ol>
+  </section>
+
+  <hr>
+
+  <!-- The five in-page sections (each must have the id used above for internal navigation) -->
+  <main>
+    <!-- 1) Intro -->
+    <section id="intro">
+      <h2>Intro</h2>
+      <p>Welcome to My Shop. This is the home page where you can navigate to products and groceries.</p>
+    </section>
+
+    <!-- 2) Featured -->
+    <section id="featured">
+      <h2>Featured</h2>
+      <p>Featured items and best sellers will be listed here (example content).</p>
+    </section>
+
+    <!-- 3) Promo -->
+    <section id="promo">
+      <h2>Promo</h2>
+      <p>Current promotions and discounts information goes here.</p>
+    </section>
+
+    <!-- 4) Contact -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Contact us at: myshop@example.com</p>
+    </section>
+
+    <!-- 5) FAQ -->
+    <section id="faq">
+      <h2>FAQ</h2>
+      <p>Common questions and their answers.</p>
+    </section>
+  </main>
+
+</body>
+</html>
